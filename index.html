@@ -3,204 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3ed">
+  <meta name="theme-color" content="#0b0d0d">
   <meta name="description" content="EVOLVE — Clothes to a Better You. Explore a considered wardrobe and become more.">
   <title>EVOLVE — Become More.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--paper:#fff;--ink:#111;--muted:#737373;--line:#e4e4e4;--green:#111;--lime:#b5e8ed;--serif:'DM Sans',Arial,sans-serif;--sans:'DM Sans',Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}button,a{font:inherit;color:inherit}a{text-decoration:none}button{cursor:pointer}.announcement{height:32px;background:var(--green);color:#f8f7f1;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.announcement span{color:var(--lime);padding:0 5px}.header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5.2%;position:relative;z-index:5;background:var(--paper)}.brand{font-family:var(--serif);font-size:29px;font-weight:600;letter-spacing:-1.4px}.brand small{font:10px var(--sans);letter-spacing:.16em;display:block;margin-top:-4px;text-transform:uppercase}.nav{display:flex;gap:34px;align-items:center;font-size:11px;letter-spacing:.11em;text-transform:uppercase}.nav a{padding:9px 0}.nav a:hover{border-bottom:1px solid}.tools{display:flex;align-items:center;gap:20px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.bag{border:0;background:none;padding:0}.menu-toggle{display:none;border:0;background:none;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
-    [hidden]{display:none!important}
-    .hero{min-height:590px;height:min(680px,calc(100svh - 104px));display:grid;grid-template-columns:38% 62%;padding:35px 5.2% 48px;gap:0;overflow:hidden}.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;z-index:2;padding:0 0 15px 2%}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--muted);margin:0 0 25px}.hero h1{font:500 clamp(53px,6.1vw,90px)/.98 var(--serif);letter-spacing:-.06em;margin:0;max-width:530px}.hero h1 em{font-weight:500;color:#71806a}.hero-copy>p:not(.eyebrow){font-size:13px;line-height:1.8;color:#6e7168;max-width:330px;margin:22px 0 28px}.button{background:var(--green);color:#fff;border:1px solid var(--green);padding:15px 20px;display:inline-flex;align-items:center;gap:24px;font-size:10px;text-transform:uppercase;letter-spacing:.14em;transition:.2s}.button:hover{background:#26382e;transform:translateY(-2px)}.hero-note{font:italic 14px var(--serif);color:#85877c;margin:24px 0 0}.hero-art{position:relative;height:100%;min-height:500px}.photo{background-image:url('assets/editorial-campaign.png');background-size:420% auto;background-repeat:no-repeat;position:absolute;overflow:hidden}.photo:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(21,27,21,.14),transparent 35%);pointer-events:none}.hero-photo-a{left:1%;top:4%;width:37%;height:66%;background-position:0% center;border-radius:45% 45% 4px 4px}.hero-photo-b{left:29%;top:20%;width:39%;height:72%;background-position:31.25% center;border-radius:46% 46% 4px 4px;z-index:2}.hero-photo-c{right:1%;top:0;width:32%;height:57%;background-position:93.75% center;border-radius:45% 45% 4px 4px}.photo-tag{position:absolute;z-index:3;background:var(--paper);padding:9px 12px;font-size:9px;letter-spacing:.14em;text-transform:uppercase}.tag-a{left:0;bottom:11%}.tag-b{right:4%;bottom:0}.hero-stamp{position:absolute;z-index:3;right:0;bottom:12%;width:105px;height:105px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;text-align:center;font:italic 13px/1.25 var(--serif);background:var(--lime);transform:rotate(10deg)}
-    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:13px 0;color:var(--green);font-size:10px;letter-spacing:.2em;text-transform:uppercase}.ticker div{display:flex;justify-content:space-around;gap:28px}.ticker b{font-weight:500}.ticker i{color:#a2aa77;font-size:13px;font-style:normal}
-    .section{padding:88px 5.2%}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}.section-head .eyebrow{margin-bottom:12px}.section h2{font:500 clamp(38px,4vw,56px)/1.05 var(--serif);letter-spacing:-.045em;margin:0}.text-link{font-size:10px;text-transform:uppercase;letter-spacing:.13em;border-bottom:1px solid;padding-bottom:6px}.filters{display:flex;gap:8px;margin:28px 0 22px}.filter{border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 15px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.filter.active,.filter:hover{background:var(--green);border-color:var(--green);color:white}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.product{min-width:0}.product-photo{height:360px;position:relative;background:linear-gradient(140deg,#e5e5dc,#c6cdc0);overflow:hidden}.product-photo:before{content:'';position:absolute;inset:0;background-image:url('assets/editorial-campaign.png');background-size:420% auto;background-repeat:no-repeat;transition:transform .5s}.product:hover .product-photo:before{transform:scale(1.04)}.product:nth-child(1) .product-photo:before{background-position:0% center}.product:nth-child(2) .product-photo:before{background-position:31.25% center}.product:nth-child(3) .product-photo:before{background-position:62.5% center}.product:nth-child(4) .product-photo:before{background-position:93.75% center}.badge{position:absolute;top:12px;left:12px;background:#f7f6f0;padding:7px 9px;font-size:9px;text-transform:uppercase;letter-spacing:.12em}.quick-add{position:absolute;bottom:10px;left:10px;right:10px;background:rgba(245,243,237,.94);border:0;padding:12px;font-size:10px;text-transform:uppercase;letter-spacing:.12em;opacity:0;transform:translateY(5px);transition:.2s}.product:hover .quick-add{opacity:1;transform:none}.product-info{display:flex;justify-content:space-between;align-items:start;padding:13px 1px 0;font-size:12px}.product-info small{display:block;color:var(--muted);font-size:10px;margin-top:5px}.price{white-space:nowrap}.empty-state{padding:50px 0;color:var(--muted);display:none}
-    .story{margin:0 5.2%;background:#e2e7d9;display:grid;grid-template-columns:1fr 1fr;min-height:430px}.story-image{min-height:430px;background-image:url('assets/editorial-campaign.png');background-size:420% auto;background-position:0% center}.story-copy{padding:70px 12%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.story-copy h2{font:500 clamp(38px,4vw,57px)/1.05 var(--serif);letter-spacing:-.05em;margin:0 0 18px}.story-copy p{font-size:12px;line-height:1.8;color:#5d655b;max-width:350px;margin:0 0 24px}.story-copy .eyebrow{margin-bottom:17px}.quote{font:italic 16px var(--serif);margin-top:22px;color:#5d655b}
-    .values{padding:80px 5.2%;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;border-bottom:1px solid var(--line)}.value{border-top:1px solid var(--green);padding-top:17px}.value b{display:block;font:500 25px var(--serif);margin-bottom:9px}.value p{font-size:11px;color:var(--muted);line-height:1.7;margin:0;max-width:280px}.newsletter{margin:70px 5.2%;background:var(--green);color:#f7f5ef;padding:43px 7%;display:flex;align-items:center;justify-content:space-between;gap:30px}.newsletter h2{font:500 34px var(--serif);margin:0 0 8px}.newsletter p{font-size:11px;color:#c2c9bf;margin:0}.signup{display:flex;border-bottom:1px solid #c1c9bc;width:min(360px,45%)}.signup input{flex:1;min-width:0;border:0;background:none;color:white;padding:13px 0;outline:none;font:11px var(--sans)}.signup input::placeholder{color:#c1c9bc}.signup button{border:0;background:none;color:var(--lime);font-size:10px;text-transform:uppercase;letter-spacing:.13em}.footer{padding:10px 5.2% 34px;display:flex;justify-content:space-between;align-items:end;color:var(--muted);font-size:10px}.footer-brand{font:500 25px var(--serif);color:var(--ink)}.footer-links{display:flex;gap:20px;text-transform:uppercase;letter-spacing:.1em}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:13px 18px;font-size:11px;z-index:10;opacity:0;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
-    @media(max-width:850px){.header{padding:0 4%}.nav{gap:17px}.hero{padding:28px 4%;grid-template-columns:42% 58%;min-height:510px}.hero-art{min-height:430px}.hero h1{font-size:clamp(50px,7vw,75px)}.section{padding:70px 4%}.products{grid-template-columns:repeat(2,1fr);gap:28px 12px}.product-photo{height:clamp(270px,47vw,400px)}.story{margin:0 4%}.story-copy{padding:45px 9%}.values{padding:65px 4%;gap:22px}.newsletter{margin:55px 4%;padding:36px 5%}}
-    @media(max-width:600px){.announcement{font-size:9px}.header{height:64px}.brand{font-size:25px}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);padding:15px 5% 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:6px}.nav.open{display:flex}.menu-toggle{display:block}.tools{gap:11px}.tools .search{display:none}.hero{height:auto;min-height:0;grid-template-columns:1fr;padding:42px 5% 23px}.hero-copy{padding:0 0 29px}.hero h1{font-size:57px}.hero-copy>p:not(.eyebrow){margin:17px 0 20px}.hero-note{display:none}.hero-art{height:370px;min-height:370px}.hero-photo-a{height:68%;width:40%}.hero-photo-b{height:83%;width:44%;left:27%;top:14%}.hero-photo-c{height:55%;width:31%}.hero-stamp{width:78px;height:78px;font-size:10px;right:1%;bottom:0}.tag-a{bottom:4%;font-size:8px}.tag-b{bottom:-1%;font-size:8px}.ticker div{justify-content:flex-start;padding-left:15px;gap:25px}.section{padding:58px 5%}.section-head{align-items:flex-end}.section h2{font-size:40px}.section-head .text-link{font-size:9px}.filters{overflow:auto;white-space:nowrap;padding-bottom:3px}.filter{flex:none}.product-photo{height:56vw;min-height:230px}.quick-add{opacity:1;transform:none;padding:10px;font-size:9px}.product-info{font-size:11px}.product-info small{font-size:9px}.story{grid-template-columns:1fr;margin:0 5%}.story-image{min-height:300px}.story-copy{padding:39px 8% 45px}.story-copy h2{font-size:43px}.values{grid-template-columns:1fr;gap:28px;padding:55px 5%}.newsletter{margin:45px 5%;display:block;padding:31px 7%}.newsletter h2{font-size:29px}.signup{width:100%;margin-top:23px}.footer{padding:10px 5% 25px;align-items:flex-start;gap:20px;flex-direction:column}.footer-links{flex-wrap:wrap;gap:12px}.footer>span{font-size:9px}}
-    /* A sharper campaign direction inspired by the reference: white space, bold sans typography, icy blue accents and overlapping fashion frames. */
-    .announcement{background:#111;color:#fff;height:31px;font-size:9px;letter-spacing:.14em}
-    .announcement span{color:#9ddde7}
-    .header{height:76px;padding-inline:4.5%;border-bottom:1px solid #ededed}
-    .brand{font-family:var(--sans);font-size:33px;font-weight:700;line-height:.8;letter-spacing:-2.8px;text-transform:uppercase}
-    .brand small{font-size:8px;font-weight:500;letter-spacing:.2em;margin-top:6px}
-    .nav{gap:26px;font-weight:600;font-size:10px;letter-spacing:.1em}
-    .tools{font-weight:600}
-    .hero{height:min(700px,calc(100svh - 107px));min-height:570px;padding:22px 4.5% 30px;grid-template-columns:32% 68%}
-    .hero-copy{padding-left:2%;}
-    .hero h1{font-family:var(--sans);font-size:clamp(64px,7.8vw,112px);font-weight:700;line-height:.82;letter-spacing:-.095em;text-transform:uppercase}
-    .hero h1 em{font-style:normal;color:#a1dfe7}
-    .eyebrow{font-weight:600;letter-spacing:.16em;color:#4f4f4f}
-    .hero-copy>p:not(.eyebrow){max-width:310px;color:#626262;font-size:12px}
-    .button{background:#fff;color:#111;border-color:#111;font-weight:600;padding:14px 18px}
-    .button:hover{background:#111;color:#fff}
-    .hero-art{min-height:510px}
-    .hero-photo-a{left:0;top:3%;width:34%;height:68%;border-radius:22px}
-    .hero-photo-b{left:28%;top:17%;width:39%;height:80%;border-radius:23px}
-    .hero-photo-c{right:1%;top:0;width:31%;height:60%;border-radius:22px}
-    .photo-tag{font-weight:600;background:#fff;letter-spacing:.1em}
-    .hero-stamp{background:#b7e9ed;color:#111;border:0;font:700 11px/1.3 var(--sans);letter-spacing:.03em;border-radius:4px;transform:rotate(5deg)}
-    .ticker{background:#b7e9ed;color:#111;border-color:#b7e9ed;font-weight:600}
-    .ticker i{color:#fff}
-    .section{padding-top:76px;padding-bottom:76px}
-    .section h2,.story-copy h2,.newsletter h2{font-family:var(--sans);font-weight:700;letter-spacing:-.065em}
-    .section h2{font-size:clamp(36px,4vw,55px)}
-    .view-all{border:0;border-bottom:1px solid;background:none;padding:0 0 6px;font-weight:600}
-    .featured-gallery{display:grid;grid-template-columns:minmax(260px,.82fr) minmax(0,2fr);align-items:center;gap:4.2vw}.featured-intro{min-height:390px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.featured-intro h2{font-size:clamp(48px,5.2vw,76px);line-height:.96;max-width:460px;margin:0;letter-spacing:-.075em}.featured-intro>p:not(.eyebrow){max-width:340px;font-size:14px;line-height:1.7;color:#5f5f5f;margin:23px 0}.featured-actions{display:flex;align-items:center;gap:28px;margin-top:32px}.gallery-controls{display:flex;gap:13px}.gallery-arrow{width:52px;height:52px;border:1px solid #111;border-radius:50%;background:white;display:grid;place-items:center;font-size:22px;transition:background .2s,color .2s}.gallery-arrow:hover{background:#111;color:white}.featured-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.featured-products .product-photo{height:auto;aspect-ratio:1.38;border-radius:22px;background:#eff3f4}.featured-products .product-photo img{object-fit:contain;background:#eff3f4}.featured-products .product-info{padding-top:17px}.featured-products .product-info>div{font-size:14px}.featured-products .product-info .price{font-size:10px;text-transform:uppercase;letter-spacing:.05em}
-    .page-enter{animation:pageEnter .42s cubic-bezier(.2,.7,.2,1) both}.gallery-enter{animation:galleryEnter .34s cubic-bezier(.2,.7,.2,1) both}@keyframes pageEnter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes galleryEnter{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
-    .reveal{opacity:0;transform:translateY(24px);transition:opacity .72s cubic-bezier(.2,.7,.2,1),transform .72s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}.reveal.is-visible{opacity:1;transform:translateY(0)}
-    .header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-    .product-details-link{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;margin-top:11px;padding-bottom:5px;border-bottom:1px solid #111;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.product-details-link:hover{color:#387e86;border-color:#387e86}
-    .product-detail-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.85fr);gap:7vw;align-items:center;margin-top:34px}.detail-photo{aspect-ratio:1/1.12;max-height:720px;overflow:hidden;background:#eff3f4;border-radius:23px;display:grid;place-items:center}.detail-photo img{width:100%;height:100%;object-fit:contain}.detail-copy{max-width:500px}.detail-copy .eyebrow{margin-bottom:17px}.detail-copy h1{font-size:clamp(42px,5vw,72px);line-height:.98;letter-spacing:-.07em;margin:0 0 20px}.detail-description{font-size:14px;line-height:1.75;color:#626262;margin:0 0 22px}.detail-code{display:inline-block;padding:10px 13px;background:#eff3f4;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:28px}.detail-enquire{display:inline-flex;align-items:center;gap:16px;background:#111;color:#fff;padding:16px 20px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.12em}.detail-enquire:hover{background:#267a53}.detail-note{font-size:11px;color:#767676;margin-top:16px}
-    .product-detail-layout{align-items:start}.detail-gallery{display:grid;grid-template-columns:68px minmax(0,1fr);gap:14px;align-items:start}.detail-gallery.single-photo{grid-template-columns:1fr}.detail-thumbs{display:flex;flex-direction:column;gap:10px}.detail-thumb{width:68px;aspect-ratio:4/5;border:1px solid #ddd;background:#eff3f4;padding:0;overflow:hidden;cursor:pointer;transition:border-color .2s,opacity .2s}.detail-thumb img{width:100%;height:100%;object-fit:cover}.detail-thumb.active,.detail-thumb:hover{border:2px solid #111}.detail-gallery .detail-photo{aspect-ratio:4/5;max-height:760px;border-radius:2px}.detail-copy h1{font-size:clamp(34px,3.3vw,48px);letter-spacing:-.055em}.detail-price{font-size:17px;font-weight:600;margin:0 0 22px}.detail-code{margin-bottom:20px}.detail-enquire{width:100%;justify-content:center;margin:2px 0 12px}.detail-note{margin:5px 0 24px}.detail-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:17px 0;margin:0 0 17px;border-top:1px solid #dcdcdc;border-bottom:1px solid #dcdcdc}.detail-facts span,.detail-facts b{display:block}.detail-facts span{font-size:9px;color:#777;text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px}.detail-facts b{font-size:11px;font-weight:600}.detail-accordion{border-top:1px solid #dcdcdc}.detail-accordion:last-of-type{border-bottom:1px solid #dcdcdc}.detail-accordion summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:color .2s}.detail-accordion summary:hover{color:#387e86}.detail-accordion summary::-webkit-details-marker{display:none}.detail-accordion summary::after{content:'+';font-size:18px;font-weight:400}.detail-accordion[open] summary::after{content:'−'}.detail-accordion p{font-size:12px;line-height:1.75;color:#666;margin:0 0 18px}.detail-related{margin-top:90px}.detail-related h2{font-size:clamp(32px,4vw,48px);margin:0 0 25px}.detail-related .products{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.detail-related .product-photo{height:300px}.detail-related .product-details-link{font-size:8px}
-    .filters{margin-top:25px}
-    .filter{border-radius:2px;text-transform:uppercase;font-weight:600}
-    .filter.active,.filter:hover{background:#111;color:#fff;border-color:#111}
-    .product-photo{background:#dbeef0}
-    .product-photo:before{display:none}
-    .product-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-    .badge{font-weight:600;background:#fff}
-    .product-code{display:block;margin-top:7px;font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#666}
-    .whatsapp-cta{position:fixed;right:24px;bottom:24px;z-index:8;display:flex;align-items:center;gap:10px;background:#25d366;color:#102217;padding:12px 17px 12px 12px;border-radius:999px;font-size:11px;font-weight:700;box-shadow:0 6px 22px rgba(0,0,0,.18);transition:transform .2s,box-shadow .2s}.whatsapp-cta:hover{transform:translateY(-2px);box-shadow:0 9px 26px rgba(0,0,0,.2)}.whatsapp-icon{width:28px;height:28px;display:grid;place-items:center;background:#fff;border-radius:50%;font-size:15px}.whatsapp-cta[aria-disabled="true"]{opacity:.75;cursor:default}
-    .product-info{font-weight:600}
-    .product-info small{font-weight:400}
-    .story{background:#b7e9ed;grid-template-columns:1.05fr .95fr}
-    .story-image{border-radius:0;background-position:0% center}
-    .story-copy{padding-inline:11%}
-    .story-copy p{color:#343d3e}
-    .story-copy h2 em{font-style:normal;color:#fff}
-    .quote{font-family:var(--sans);font-size:13px}
-    .values{border-bottom:1px solid #e4e4e4}
-    .value{border-color:#111}
-    .value b{font-family:var(--sans);font-weight:700;font-size:19px;letter-spacing:-.04em}
-    .newsletter{background:#111}
-    .newsletter h2{letter-spacing:-.05em}
-    .newsletter p{color:#c8c8c8}
-    .signup button{color:#b7e9ed;font-weight:600}
-    .newsletter{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,1fr) 156px;align-items:center;gap:clamp(24px,4vw,68px)}.newsletter-copy h2{margin-bottom:8px}.newsletter .signup{width:100%;margin:0}.whatsapp-qr-card{width:156px;text-align:center;justify-self:end}.whatsapp-qr-frame{width:124px;height:124px;margin:0 auto 10px;padding:9px;background:#fff;display:grid;place-items:center;border-radius:3px}.whatsapp-qr-frame img{display:none;width:100%;height:100%;image-rendering:pixelated}.qr-placeholder{width:100%;height:100%;display:grid;place-items:center;background:repeating-conic-gradient(#111 0% 25%,#fff 0% 50%) 0 0/14px 14px;position:relative}.qr-placeholder::after{content:'WA';width:40px;height:40px;border:5px solid white;border-radius:50%;background:#25d366;color:#102217;display:grid;place-items:center;font-size:11px;font-weight:700;box-shadow:0 0 0 3px #111}.qr-caption{font-size:10px!important;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff!important;margin:0 0 4px!important}.qr-note{font-size:9px!important;line-height:1.4;color:#c8c8c8!important}
-    @media(max-width:850px){.hero{grid-template-columns:36% 64%;padding-inline:4%;min-height:500px}.hero h1{font-size:clamp(58px,8vw,83px)}.featured-gallery{grid-template-columns:minmax(215px,.8fr) minmax(0,1.5fr);gap:24px}.featured-intro{min-height:330px}.featured-intro h2{font-size:clamp(42px,6vw,60px)}.featured-products{gap:13px}.featured-products .product-photo{border-radius:17px}.gallery-arrow{width:45px;height:45px}}
-    @media(max-width:850px){.newsletter{grid-template-columns:minmax(0,1fr) minmax(220px,1fr) 140px;gap:22px}.whatsapp-qr-card{width:140px}.whatsapp-qr-frame{width:112px;height:112px}}
-    @media(max-width:600px){.header{height:64px}.brand{font-size:27px}.hero{grid-template-columns:1fr;min-height:0;height:auto;padding:38px 5% 22px}.hero h1{font-size:62px}.hero-art{height:365px;min-height:365px}.hero-photo-a{border-radius:14px}.hero-photo-b{border-radius:14px}.hero-photo-c{border-radius:14px}.hero-stamp{border-radius:50%}.section{padding:56px 5%}.featured-gallery{grid-template-columns:1fr;gap:28px}.featured-intro{min-height:0}.featured-intro h2{font-size:51px}.featured-intro>p:not(.eyebrow){font-size:12px;margin:15px 0}.featured-actions{margin-top:8px;justify-content:space-between;width:100%}.featured-products{grid-template-columns:1fr}.featured-products .product-photo{aspect-ratio:1.15;border-radius:17px}.featured-products .product-info>div{font-size:13px}.product-photo{height:56vw}.story{grid-template-columns:1fr}.story-image{min-height:300px}.story-copy{padding:40px 8%}.newsletter{grid-template-columns:1fr;gap:24px}.newsletter h2{font-size:29px}.newsletter .signup{width:100%;margin-top:4px}.whatsapp-qr-card{justify-self:start;display:grid;grid-template-columns:84px 1fr;align-items:center;column-gap:14px;width:100%;text-align:left}.whatsapp-qr-frame{width:84px;height:84px;padding:7px;margin:0;grid-row:span 2}.qr-placeholder{background-size:10px 10px}.qr-placeholder::after{width:30px;height:30px;border-width:4px;font-size:9px}.qr-caption{margin:0 0 5px!important}.qr-note{margin:0!important}.whatsapp-cta{right:14px;bottom:14px;padding:9px 13px 9px 9px;font-size:10px}.whatsapp-icon{width:26px;height:26px}}
-    @media(max-width:850px){.product-detail-layout{grid-template-columns:1fr 1fr;gap:4vw}.detail-gallery{grid-template-columns:54px minmax(0,1fr);gap:10px}.detail-thumb{width:54px}.detail-related .products{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-related .product-photo{height:42vw}}
-    @media(max-width:600px){.product-detail-layout{grid-template-columns:1fr;gap:28px;margin-top:24px}.detail-gallery{grid-template-columns:1fr;gap:10px}.detail-gallery .detail-photo{order:1;aspect-ratio:4/5;border-radius:2px}.detail-thumbs{order:2;flex-direction:row;overflow-x:auto}.detail-thumb{flex:0 0 60px;width:60px}.detail-copy h1{font-size:38px}.detail-related{margin-top:58px}.detail-related .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.detail-related .product-photo{height:55vw}}
-    /* EVOLVE design system: charcoal, sand, metallic silver and olive. */
-    :root{--paper:#0b0d0d;--ink:#e9e2d6;--muted:#9a9a92;--line:#343632;--green:#191b19;--lime:#e8e1d4;--champagne:#e8e1d4;--olive:#4a4f42;--silver:#c7c9c7;--sand:#e8e1d4}
-    body{background:var(--paper);color:var(--ink)}
-    .announcement{background:#070909;color:var(--sand);border-bottom:1px solid #343632}.announcement span{color:var(--olive)}
-    .header{background:rgba(11,13,13,.94);border-color:#343632;color:var(--sand)}
-    .nav a:hover,.tools a:hover{color:var(--sand)}
-    .brand{display:flex;align-items:center;gap:15px;font-size:23px;font-style:italic;font-weight:600;letter-spacing:.16em;color:var(--sand)}
-    .brand-lockup{display:flex;flex-direction:column;gap:5px}
-    .brand small{font-size:8px;font-style:normal;font-weight:500;letter-spacing:.34em;margin:0;color:var(--sand)}
-    .brand-divider{height:37px;width:1px;background:var(--sand);opacity:.65;transform:skew(-15deg)}
-    .e-mark{display:block;width:54px;height:37px;flex:none;object-fit:contain;mix-blend-mode:screen}
-    .hero{background:#0b0d0d}
-    .hero h1{font-size:clamp(61px,7.4vw,105px);line-height:.88;letter-spacing:-.085em;color:var(--sand)}
-    .hero h1 em{color:#bec0b9}
-    .hero-copy>p:not(.eyebrow){color:#c1beb6}.hero-note{color:#aaa79e;letter-spacing:.2em;font-style:normal;font-size:9px;text-transform:uppercase}
-    .eyebrow{color:#aaa79e}.hero-stamp{background:var(--sand);color:#151715;border:1px solid rgba(255,255,255,.15);font:600 10px/1.45 var(--sans);letter-spacing:.15em;text-transform:uppercase;border-radius:50%;transform:rotate(7deg)}
-    .photo-tag{background:rgba(11,13,13,.88);color:var(--sand);border:1px solid rgba(232,225,212,.45)}
-    .button{background:var(--sand);color:#101211;border-color:var(--sand)}.button:hover{background:#b8baaf;border-color:#b8baaf;color:#101211}
-    .ticker{background:#151816;color:#d9d9d3;border-color:#343632}.ticker i{color:#8e9385}
-    .section h2,.featured-intro h2,.story-copy h2,.newsletter h2{color:var(--sand)}
-    .featured-intro>p:not(.eyebrow){color:#aaa79e}.filter{background:transparent;border-color:#53554f;color:#c8c8c2}
-    .filter.active,.filter:hover{background:var(--sand);border-color:var(--sand);color:#151715}
-    .featured-intro h2 em,.story-copy h2 em{font-style:normal;color:#bfc0ba}
-    .gallery-arrow{background:transparent;color:var(--sand);border-color:#a5a69f}.gallery-arrow:hover{background:var(--sand);color:#111;border-color:var(--sand)}
-    .featured-products .product-photo{border-radius:0;border:1px solid #353833;background:#222522}
-    .featured-products .product-info>div,.product-info{color:var(--sand)}.featured-products .product-info .price,.product-info small{color:#aaa79e}
-    .product-photo{background:#1b1e1b}.badge{background:#e8e1d4;color:#141614}
-    .product-details-link{border-color:#aaa79e;color:var(--sand)}.product-details-link:hover{color:#bdc0b7;border-color:#bdc0b7}
-    .story{background:#171a17;color:var(--sand)}.story-image{border:1px solid #383a34}.story-copy p,.story-copy .quote{color:#b9b7af}
-    .text-link{color:var(--sand);border-color:#aaa79e}.text-link:hover{color:#c4c7bf}
-    .values{border-color:#343632}.value{border-color:#777d6b}.value b{color:var(--sand)}.value p{color:#aaa79e}
-    .newsletter{background:#141715;color:var(--sand);border:1px solid #333630}.newsletter p{color:#aaa79e}.signup{border-color:#aaa79e}.signup input{color:var(--sand)}.signup button{color:var(--sand)}
-    .whatsapp-qr-frame{background:var(--sand)}.qr-caption{color:var(--sand)!important}.qr-note{color:#aaa79e!important}
-    .detail-photo{background:#171a17;border:1px solid #343632}.detail-thumb{background:#171a17;border-color:#4a4d47}.detail-thumb.active,.detail-thumb:hover{border-color:var(--sand)}
-    .detail-copy h1{color:var(--sand)}.detail-price{color:var(--sand)}.detail-description,.detail-accordion p{color:#b5b3ac}.detail-code{background:#222522;color:var(--sand);border:1px solid #41443d}.detail-enquire{background:var(--sand);color:#121413}.detail-enquire:hover{background:#b9bbb4;color:#121413}.detail-note{color:#aaa79e}
-    .detail-facts{border-color:#41443d}.detail-facts span{color:#aaa79e}.detail-facts b{color:var(--sand)}.detail-accordion{border-color:#41443d}.detail-accordion summary{color:var(--sand)}.detail-related h2{color:var(--sand)}
-    .footer{color:#aaa79e;border-top:1px solid #343632}.footer-brand{display:inline-flex;align-items:center;gap:9px;color:var(--sand);font-style:italic;letter-spacing:.13em}.footer-brand-mark{display:block;width:39px;height:27px;object-fit:contain;mix-blend-mode:screen}.footer-links a:hover{color:#d1d2cb}
-    .toast{background:var(--sand);color:#101211}.whatsapp-cta{background:#d9e6d7;color:#19321f}
-    .product-detail-page>.section{padding-top:42px;padding-bottom:110px}
-    .detail-intro{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.78fr);gap:clamp(42px,8vw,132px);align-items:center;margin-top:30px}
-    .detail-visual{min-width:0}.detail-photo{position:relative;aspect-ratio:4/4.8;max-height:none;border:1px solid #363934;border-radius:0;background:radial-gradient(ellipse at 50% 40%,#30332e 0,#171a18 64%,#111312 100%);overflow:hidden}
-    .detail-photo img{padding:4%;object-fit:contain;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.detail-photo:hover img{transform:scale(1.025)}
-    .detail-image-count{position:absolute;left:22px;bottom:20px;color:#e8e1d4;background:rgba(10,12,11,.76);padding:9px 12px;font-size:10px;letter-spacing:.15em}.detail-image-count b{font-weight:600;color:#fff}
-    .detail-gallery-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:15px}.detail-thumbs{display:flex;flex-direction:row;gap:8px;overflow-x:auto;scrollbar-width:none}.detail-thumbs::-webkit-scrollbar{display:none}.detail-thumb{flex:0 0 61px;width:61px;height:72px;aspect-ratio:auto;border:1px solid #454741;opacity:.72;transition:opacity .25s,border-color .25s,transform .25s}.detail-thumb:hover{transform:translateY(-2px);opacity:1}.detail-thumb.active{border:1px solid var(--sand);opacity:1}.detail-gallery-arrow{width:35px;height:35px;flex:none;border:1px solid #65675f;background:transparent;color:var(--sand);font-size:14px;transition:background .2s,color .2s,border-color .2s}.detail-gallery-arrow:hover{background:var(--sand);color:#111;border-color:var(--sand)}
-    .detail-copy{max-width:520px}.detail-copy .eyebrow{margin-bottom:25px;font-size:9px;letter-spacing:.2em}.detail-copy h1{font-size:clamp(45px,5.2vw,82px);line-height:.92;letter-spacing:-.075em;margin:0 0 23px}.detail-description{max-width:430px;font-size:14px;line-height:1.75;color:#c5c2bb;margin:0 0 30px}.detail-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-top:1px solid #41443d;border-bottom:1px solid #41443d;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#b9b7af}.detail-meta span:first-child{color:#85877f}.detail-meta b{color:var(--sand);font-size:10px}.detail-meta i{height:13px;width:1px;background:#53564e;margin:0 5px}.detail-price-block{display:flex;flex-direction:column;gap:9px;margin:23px 0 19px}.detail-price-block span{font-size:9px;color:#999991;letter-spacing:.15em}.detail-price-block b{font-size:13px;font-weight:500;color:var(--sand)}.detail-copy .detail-enquire{width:100%;min-height:52px;justify-content:space-between;padding:16px 19px;font-size:10px}.detail-copy .detail-enquire span{font-size:16px}.detail-copy .detail-note{margin:10px 0 24px;font-size:10px}.detail-copy .detail-note strong{color:var(--sand);letter-spacing:.08em}.detail-explore{display:inline-flex;align-items:center;gap:14px;padding-bottom:7px;border-bottom:1px solid #676960;color:var(--sand);font-size:9px;letter-spacing:.14em;text-transform:uppercase;transition:gap .25s,color .25s}.detail-explore:hover{gap:20px;color:#c1c4bb}
-    .detail-story{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);gap:7vw;align-items:center;margin-top:125px;padding:77px 6%;background:#141715;border:1px solid #30332f;scroll-margin-top:105px}.detail-story-heading .eyebrow,.detail-information .eyebrow,.detail-related>.eyebrow{margin-bottom:15px}.detail-story-heading h2,.detail-information h2{font-size:clamp(36px,4.5vw,63px);line-height:.98;letter-spacing:-.07em;margin:0 0 17px;color:var(--sand)}.detail-story-heading>p:last-child{max-width:360px;color:#b6b4ad;font-size:12px;line-height:1.8}.detail-note-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.detail-note-card{min-height:148px;padding:19px;border:1px solid #3b3e38;background:linear-gradient(145deg,#1d211d,#171a18);display:flex;flex-direction:column;justify-content:space-between}.detail-note-card span{color:#9a9d90;font-size:9px;letter-spacing:.17em}.detail-note-card p{margin:22px 0 0;color:var(--sand);font-size:clamp(14px,1.4vw,19px);line-height:1.3}
-    .detail-information{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.2fr);gap:7vw;padding:105px 3% 25px;scroll-margin-top:110px}.detail-information h2{max-width:360px}.detail-accordions{border-top:1px solid #41443d}.detail-accordions .detail-accordion:last-child{border-bottom:1px solid #41443d}.detail-accordions .detail-accordion summary{padding:21px 0;font-size:10px}.detail-accordions .detail-accordion p{max-width:580px;font-size:12px;line-height:1.85;color:#b5b3ac}
-    .detail-related{margin-top:105px;padding-top:58px;border-top:1px solid #343632}.detail-related h2{font-size:clamp(38px,4.5vw,60px);letter-spacing:-.065em}.detail-related .products{gap:14px}.detail-related .product-photo{height:auto;aspect-ratio:4/5;background:#191c19;border:1px solid #30332f}.detail-related .product-info{align-items:start;gap:12px}.detail-related .product-info>div{color:var(--sand)}.detail-related .product-details-link{font-size:8px}
-    /* Keep product imagery edge-to-edge, proportional, and softly rounded. */
-    .product-photo{border-radius:16px;overflow:hidden;background:#eeede8}
-    .product-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:inherit}
-    .featured-products .product-photo{border-radius:20px}
-    .featured-products .product-photo>img{object-fit:cover;background:transparent}
-    .detail-related .product-photo{border-radius:15px}
-    @media(max-width:850px){.detail-intro{grid-template-columns:minmax(0,1fr) minmax(270px,.9fr);gap:34px}.detail-story,.detail-information{gap:35px;padding-inline:4%}.detail-note-card{min-height:130px}.detail-related .products{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:600px){.product-detail-page>.section{padding-top:30px;padding-bottom:70px}.detail-intro{grid-template-columns:1fr;gap:31px;margin-top:25px}.detail-photo{aspect-ratio:4/4.9}.detail-photo img{padding:3%}.detail-gallery-controls{justify-content:flex-start}.detail-thumb{flex-basis:54px;width:54px;height:63px}.detail-copy h1{font-size:clamp(43px,12vw,62px);margin-bottom:17px}.detail-copy .eyebrow{margin-bottom:17px}.detail-description{font-size:13px;margin-bottom:23px}.detail-story{grid-template-columns:1fr;gap:24px;margin-top:70px;padding:32px 22px}.detail-story-heading h2,.detail-information h2{font-size:42px}.detail-note-card{min-height:115px;padding:15px}.detail-note-card p{font-size:14px}.detail-information{grid-template-columns:1fr;gap:20px;padding:72px 0 10px}.detail-related{margin-top:70px;padding-top:42px}.detail-related .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.detail-related .product-info{display:block}.detail-related .product-details-link{font-size:7px}}
-    @media(max-width:600px){.brand{font-size:19px;gap:9px}.brand-divider{height:30px}.e-mark{width:42px;height:29px}.hero h1{font-size:clamp(55px,15vw,76px)}}
-    @media(prefers-reduced-motion:reduce){.page-enter,.gallery-enter{animation:none}.reveal{opacity:1;transform:none}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/storefront.css">
 </head>
 <body>
-  <div class="announcement">EVOLVE <span>·</span> BECOME MORE. <span>·</span> CLOTHES TO A BETTER YOU.</div>
   <header class="header">
-    <button class="menu-toggle" aria-label="Toggle menu">Menu</button>
-    <a class="brand" href="#top" aria-label="EVOLVE home"><img class="e-mark" src="assets/evolve-e-logo.png" alt=""><span class="brand-divider" aria-hidden="true"></span><span class="brand-lockup">EVOLVE<small>BECOME MORE.</small></span></a>
-    <nav class="nav" id="nav"><a href="#shop">Shop all</a><a href="#shop">Clothing</a><a href="#story">Our story</a><a href="#values">The good stuff</a></nav>
-    <div class="tools"><a class="search" href="#shop">Find your fit</a></div>
+    <a class="brand" href="#top" aria-label="EVOLVE home"><img class="e-mark" src="assets/evolve-e-logo.png" alt=""><span class="brand-lockup">EVOLVE<small>BECOME MORE.</small></span></a>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation"><a href="#all-products">Shop all</a><a href="#story">Our story</a><a href="#values">The good stuff</a></nav>
   </header>
   <main id="top">
     <section class="hero">
-      <div class="hero-copy"><p class="eyebrow">Clothes to a better you</p><h1>Wear your<br>next <em>self.</em></h1><p>A considered edit for the person you’re becoming. Find the pieces that help you feel more like you.</p><a class="button" href="#shop">Explore the edit <span>↗</span></a><p class="hero-note">EVOLVE · BECOME MORE.</p></div>
-      <div class="hero-art" aria-label="Editorial fashion collage"><div class="photo hero-photo-a"></div><div class="photo hero-photo-b"></div><div class="photo hero-photo-c"></div><span class="photo-tag tag-a">Find your form</span><span class="photo-tag tag-b">A new perspective</span><div class="hero-stamp">EVOLVE<br><span>BECOME</span><br>MORE.</div></div>
-    </section>
-    <div class="ticker"><div><b>FASHION</b><i>/</i><b>STYLE</b><i>/</i><b>EVOLUTION</b><i>✳</i><b>BECOME MORE.</b><i>/</i><b>CLOTHES TO A BETTER YOU.</b></div></div>
-    <section class="section" id="shop">
-      <div class="featured-gallery">
-        <div class="featured-intro"><p class="eyebrow">The current collection</p><h2>Meet your new favourites.</h2><p>Good finds, chosen with care. Take a look through a few pieces from the edit.</p><div class="featured-actions"><div class="gallery-controls"><button class="gallery-arrow gallery-prev" type="button" aria-label="Previous products">‹</button><button class="gallery-arrow gallery-next" type="button" aria-label="Next products">›</button></div><a class="text-link view-all" href="#all-products">View all ↗</a></div></div>
-        <div class="products featured-products" id="home-products"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Clothes to a Better You.</p>
+        <h1>Wear your<br>next <em>self.</em></h1>
+        <p>A small selection of everyday clothes, picked with care.</p>
+        <a class="button" id="hero-whatsapp" target="_blank" rel="noopener noreferrer" hidden>Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Three styled looks with relaxed denim, knits and light layers">
+        <div class="campaign-frame hero-photo-a"></div>
+        <div class="campaign-frame hero-photo-b"></div>
+        <div class="campaign-frame hero-photo-c"></div>
       </div>
     </section>
-    <section class="story" id="story"><div class="story-image" role="img" aria-label="A joyful day in a cherry knit"></div><div class="story-copy"><p class="eyebrow">The EVOLVE point of view</p><h2>Become<br>more <em>you.</em></h2><p>Style is a way to meet the person you’re becoming. We bring together a small, considered mix of pieces to make that next version feel like your own.</p><a class="text-link" href="#values">Discover our point of view ↗</a><span class="quote">“Clothes to a better you.”</span></div></section>
-    <section class="values" id="values"><div class="value"><b>Picked with care</b><p>Every piece earns its place. We keep our collection small so the good ones stand out.</p></div><div class="value"><b>Made for real life</b><p>Easy to wear, easy to style, and ready for whatever your kind of day looks like.</p></div><div class="value"><b>Here for the long run</b><p>Good clothes should get better with every wear. We’re into keeping things in rotation.</p></div></section>
-  <section class="newsletter"><div class="newsletter-copy"><h2>Good things, occasionally.</h2><p>New finds and little notes from our corner of the wardrobe.</p></div><form class="signup"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Count me in ↗</button></form><aside class="whatsapp-qr-card" aria-label="WhatsApp QR code"><div class="whatsapp-qr-frame"><div class="qr-placeholder" id="qr-placeholder" aria-hidden="true"></div><img id="whatsapp-qr" alt="Scan to open our WhatsApp chat"></div><p class="qr-caption">Scan to say hello</p><p class="qr-note" id="qr-note">WhatsApp QR activates when you add your phone number.</p></aside></section>
+    <section class="section" id="shop" aria-labelledby="featured-title">
+      <div class="featured-gallery">
+        <div class="featured-intro">
+          <p class="eyebrow">The current collection</p>
+          <h2 id="featured-title">Meet your new favourites.</h2>
+          <div class="featured-actions">
+            <div class="gallery-controls" hidden>
+              <button class="gallery-arrow gallery-prev" type="button" aria-label="Previous products" aria-controls="home-products">←</button>
+              <button class="gallery-arrow gallery-next" type="button" aria-label="Next products" aria-controls="home-products">→</button>
+            </div>
+            <a class="text-link" href="#all-products">View all <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="products featured-products" id="home-products" role="region" aria-label="Featured products" tabindex="0"></div>
+      </div>
+    </section>
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="story-copy">
+        <p class="eyebrow">Our story</p>
+        <h2 id="story-title">Become<br>more <em>you.</em></h2>
+        <p>Style is a way to meet the person you’re becoming. We bring together a small, considered mix of pieces to make that next version feel like your own.</p>
+        <a class="text-link" href="#values">What we look for <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="story-visual" role="img" aria-label="Relaxed layers and denim styled for everyday wear">
+        <div class="campaign-frame story-image"></div>
+        <div class="campaign-frame story-image-accent"></div>
+      </div>
+    </section>
+    <section class="values" id="values" aria-label="What EVOLVE looks for">
+      <div class="value"><h3>Picked with care</h3><p>Every piece earns its place. We keep our collection small so the good ones stand out.</p></div>
+      <div class="value"><h3>Made for real life</h3><p>Easy to wear, easy to style, and ready for whatever your kind of day looks like.</p></div>
+      <div class="value"><h3>Here for the long run</h3><p>Good clothes should get better with every wear. We’re into keeping things in rotation.</p></div>
+    </section>
   </main>
   <main id="all-products-page" class="collection-page" hidden>
     <section class="section">
       <a class="text-link back-home" href="#top">← Back to home</a>
-      <div class="section-head collection-heading"><div><p class="eyebrow">The complete edit</p><h2>All the good things.</h2></div></div>
+      <div class="section-head"><p class="eyebrow">The complete edit</p><h1>All the good things.</h1></div>
       <div class="filters" role="group" aria-label="Filter products"><button class="filter active" data-filter="all">All pieces</button><button class="filter" data-filter="knits">Knitwear</button><button class="filter" data-filter="jackets">Jackets</button><button class="filter" data-filter="bottoms">Bottoms</button><button class="filter" data-filter="hoodies">Hoodies</button><button class="filter" data-filter="leather">Leather</button></div>
       <div class="products" id="all-products-grid"></div>
-      <p class="empty-state">More good things are on their way.</p>
+      <p class="empty-state" hidden>More good things are on their way.</p>
     </section>
   </main>
   <main id="product-detail-page" class="product-detail-page" hidden>
     <section class="section"><a class="text-link back-home" href="#all-products">← Back to all pieces</a><div id="product-detail-content"></div></section>
   </main>
-  <footer class="footer"><div><a class="footer-brand" href="#top" aria-label="EVOLVE home"><img class="footer-brand-mark" src="assets/evolve-e-logo.png" alt="">EVOLVE</a><div>BECOME MORE. · Clothes to a Better You.</div></div><div class="footer-links"><a href="#shop">Instagram</a><a href="#story">Contact</a><a href="#values">Shipping & returns</a></div><span>© 2026 EVOLVE. Become more.</span></footer>
-  <!-- Replace YOUR_WHATSAPP_NUMBER with your country code and number, digits only. -->
-  <a class="whatsapp-cta" id="whatsapp-cta" href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20a%20product." target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp"><span class="whatsapp-icon">WA</span><span>Chat on WhatsApp</span></a>
-  <div class="toast" role="status"></div>
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <a class="footer-brand" href="#top" aria-label="EVOLVE home"><img class="footer-brand-mark" src="assets/evolve-e-logo.png" alt="">EVOLVE</a>
+        <p class="footer-tagline">Become More.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#all-products">Shop all</a>
+        <a href="#story">Our story</a>
+      </nav>
+      <div class="footer-contact" id="contact-panel" hidden>
+        <a class="footer-contact-link" id="footer-whatsapp" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="footer-qr" id="qr-whatsapp-link" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat" hidden><img id="whatsapp-qr" width="607" height="607" alt="WhatsApp QR code"></a>
+        <p id="qr-caption" hidden>Scan to open the chat on your phone.</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 EVOLVE</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <!-- If you change this link, regenerate assets/whatsapp-qr.png with scripts/generate-whatsapp-qr.py (requires segno). -->
+  <a class="whatsapp-cta" id="whatsapp-cta" href="https://wa.me/qr/BTYWCT4JTCHCM1?s=p" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" hidden>WhatsApp <span aria-hidden="true">↗</span></a>
   <script src="assets/images/catalog.js"></script>
   <script>
-    const toast=document.querySelector('.toast');
-    let toastTimer;
-    function showToast(message){toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2200)}
     const escapeHtml=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
     const assetUrl=image=>`assets/images/${image.split('/').map(encodeURIComponent).join('/')}`;
-    const revealObserver='IntersectionObserver'in window?new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}),{threshold:.12,rootMargin:'0px 0px -5% 0px'}):null;
-    function watchReveals(elements){elements.forEach((element,index)=>{element.classList.add('reveal');element.style.setProperty('--reveal-delay',`${Math.min(index%4,3)*75}ms`);if(revealObserver)revealObserver.observe(element);else element.classList.add('is-visible')})}
-    watchReveals(document.querySelectorAll('.hero-copy,.hero-art,.story-image,.story-copy,.value,.newsletter'));
+    const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const revealObserver='IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+      for(const entry of entries){
+        if(!entry.isIntersecting)continue;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    },{threshold:.08}) : null;
+
+    function watchReveals(elements){
+      if(!revealObserver||reducedMotion.matches)return;
+      elements.forEach((element,index)=>{
+        element.classList.add('reveal');
+        element.style.setProperty('--reveal-delay',`${index%4*45}ms`);
+        revealObserver.observe(element);
+      });
+    }
+    watchReveals(document.querySelectorAll('.hero-copy,.hero-art,.featured-intro,.featured-products,.story-copy,.story-visual,.value,.footer-main'));
 
     function productMarkup(product){
       const card=document.createElement('article');
-      card.className='product reveal';
+      card.className='product';
       card.dataset.category=product.category||'other';
-      card.innerHTML=`<div class="product-photo"><img src="${assetUrl(product.image)}" alt="${escapeHtml(product.alt||product.title||'Clothing item')}"><span class="badge">${escapeHtml(product.badge||'New find')}</span></div><div class="product-info"><div>${escapeHtml(product.title||'New find')}<small>${escapeHtml(product.description||'New arrival')}</small><span class="product-code">Code: ${escapeHtml(product.code||'')}</span></div><a class="product-details-link" href="#product/${encodeURIComponent(product.code||'')}">View details ↗</a></div>`;
+      card.innerHTML=`
+        <a class="product-image-link" href="#product/${encodeURIComponent(product.code||'')}" aria-label="View ${escapeHtml(product.title||'product')} details">
+          <img src="${assetUrl(product.image)}" alt="${escapeHtml(product.alt||product.title||'Clothing item')}" loading="lazy" decoding="async">
+        </a>
+        <div class="product-info">
+          <h3>${escapeHtml(product.title||'New find')}</h3>
+          ${product.description?`<p>${escapeHtml(product.description)}</p>`:''}
+          <p class="product-code">Code: ${escapeHtml(product.code||'')}</p>
+        </div>`;
       return card;
     }
 
@@ -208,27 +140,81 @@
     const homeProducts=document.querySelector('#home-products');
     const allProductsGrid=document.querySelector('#all-products-grid');
     const featuredCards=[];
-    sourceProducts.forEach((product,index)=>{const card=productMarkup(product);card.style.setProperty('--reveal-delay',`${index%2*90}ms`);featuredCards.push(card);homeProducts.append(card);allProductsGrid.append(productMarkup(product))});
-    let carouselStart=0;
-    function updateFeatured(){const count=window.matchMedia('(max-width: 600px)').matches?1:2;const visible=new Set(Array.from({length:Math.min(count,featuredCards.length)},(_,offset)=>(carouselStart+offset)%featuredCards.length));featuredCards.forEach((card,index)=>{card.hidden=!visible.has(index);if(visible.has(index)){card.classList.remove('gallery-enter');void card.offsetWidth;card.classList.add('gallery-enter')}})}
-    document.querySelector('.gallery-prev').addEventListener('click',()=>{const count=window.matchMedia('(max-width: 600px)').matches?1:2;carouselStart=(carouselStart-count+featuredCards.length)%featuredCards.length;updateFeatured()});
-    document.querySelector('.gallery-next').addEventListener('click',()=>{const count=window.matchMedia('(max-width: 600px)').matches?1:2;carouselStart=(carouselStart+count)%featuredCards.length;updateFeatured()});
-    window.addEventListener('resize',updateFeatured);updateFeatured();watchReveals([...featuredCards,...allProductsGrid.querySelectorAll('.product')]);
+    sourceProducts.forEach(product=>{
+      const card=productMarkup(product);
+      featuredCards.push(card);
+      homeProducts.append(card);
+      allProductsGrid.append(productMarkup(product));
+    });
+    const galleryPrevious=document.querySelector('.gallery-prev');
+    const galleryNext=document.querySelector('.gallery-next');
+    const singleCardGallery=window.matchMedia('(max-width: 680px)');
+    let galleryPage=0;
+    let galleryStops=[];
+    let galleryScrollTimer;
+    function updateGalleryControls(){
+      galleryPrevious.parentElement.hidden=galleryStops.length<2;
+      galleryPrevious.disabled=galleryPage<=0;
+      galleryNext.disabled=galleryPage>=galleryStops.length-1;
+    }
+    function galleryPosition(index){
+      return featuredCards[index].getBoundingClientRect().left-featuredCards[0].getBoundingClientRect().left;
+    }
+    function refreshGallery(){
+      if(!homeProducts.clientWidth)return;
+      const count=singleCardGallery.matches?1:2;
+      galleryStops=[];
+      for(let index=0;index<featuredCards.length;index+=count){
+        const stop=Math.min(index,Math.max(0,featuredCards.length-count));
+        if(galleryStops.at(-1)!==stop)galleryStops.push(stop);
+      }
+      galleryPage=Math.min(galleryPage,Math.max(0,galleryStops.length-1));
+      if(galleryStops.length)homeProducts.scrollTo({left:galleryPosition(galleryStops[galleryPage]),behavior:'auto'});
+      updateGalleryControls();
+    }
+    function moveGallery(step){
+      const next=Math.max(0,Math.min(galleryPage+step,galleryStops.length-1));
+      if(next===galleryPage||!galleryStops.length)return;
+      galleryPage=next;
+      updateGalleryControls();
+      homeProducts.scrollTo({left:galleryPosition(galleryStops[galleryPage]),behavior:reducedMotion.matches?'auto':'smooth'});
+    }
+    galleryPrevious.addEventListener('click',()=>moveGallery(-1));
+    galleryNext.addEventListener('click',()=>moveGallery(1));
+    homeProducts.addEventListener('scroll',()=>{
+      clearTimeout(galleryScrollTimer);
+      galleryScrollTimer=setTimeout(()=>{
+        if(!homeProducts.clientWidth||!galleryStops.length)return;
+        const left=homeProducts.scrollLeft;
+        galleryPage=galleryStops.reduce((nearest,stop,index)=>Math.abs(galleryPosition(stop)-left)<Math.abs(galleryPosition(galleryStops[nearest])-left)?index:nearest,0);
+        updateGalleryControls();
+      },160);
+    },{passive:true});
+    window.addEventListener('resize',refreshGallery);
+    refreshGallery();
+    watchReveals(allProductsGrid.querySelectorAll('.product'));
 
     const homePage=document.querySelector('#top');
     const allProductsPage=document.querySelector('#all-products-page');
     const productDetailPage=document.querySelector('#product-detail-page');
     const detailContent=document.querySelector('#product-detail-content');
     const whatsappLink=document.querySelector('#whatsapp-cta');
-    const whatsappPhone=(whatsappLink.href.match(/wa\.me\/([^/?#]+)/)||[])[1]||'';
-    if(/^\d{8,15}$/.test(whatsappPhone)){
+    const whatsappUrl=new URL(whatsappLink.href);
+    const isPhoneLink=/^\/\d{8,15}\/?$/.test(whatsappUrl.pathname);
+    const hasWhatsApp=whatsappUrl.protocol==='https:'&&whatsappUrl.hostname==='wa.me'&&(isPhoneLink||/^\/qr\/[A-Za-z0-9]+\/?$/.test(whatsappUrl.pathname));
+    if(hasWhatsApp){
+      whatsappLink.hidden=false;
+      for(const id of ['hero-whatsapp','footer-whatsapp','qr-whatsapp-link']){
+        document.getElementById(id).href=whatsappLink.href;
+      }
+      document.querySelector('#hero-whatsapp').hidden=false;
+      document.querySelector('#contact-panel').hidden=false;
       const qrImage=document.querySelector('#whatsapp-qr');
-      const qrPlaceholder=document.querySelector('#qr-placeholder');
-      const qrNote=document.querySelector('#qr-note');
-      const waUrl=`https://wa.me/${whatsappPhone}`;
-      qrImage.src=`https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=0&data=${encodeURIComponent(waUrl)}`;
-      qrImage.onload=()=>{qrImage.style.display='block';qrPlaceholder.hidden=true;qrNote.textContent='Open WhatsApp and send us a message.'};
-      qrImage.onerror=()=>{qrNote.textContent='WhatsApp QR could not load. Please use the chat button.'};
+      qrImage.onload=()=>{
+        document.querySelector('#qr-whatsapp-link').hidden=false;
+        document.querySelector('#qr-caption').hidden=false;
+      };
+      qrImage.src='assets/whatsapp-qr.png';
     }
     const galleryGroups={
       'jackets/jackets-pair-close.jpg':['jackets/jackets-pair-close.jpg','jackets/jackets-pair.jpg'],
@@ -252,41 +238,39 @@
       const photoAlt=image=>photoDescriptions[image]||product.alt||product.title;
       const galleryButtons=gallery.length>1?`<div class="detail-thumbs" role="tablist" aria-label="Product views">${gallery.map((image,index)=>`<button class="detail-thumb${index===0?' active':''}" type="button" role="tab" aria-selected="${index===0}" data-index="${index}" aria-label="Show product view ${index+1}"><img src="${assetUrl(image)}" alt=""></button>`).join('')}</div>`:'';
       const related=sourceProducts.filter(item=>item.category===product.category&&item.code!==product.code).slice(0,4);
-      const message=encodeURIComponent(`Hi, I would like to ask about ${product.title} (${product.code}).`);
-      const chatBase=document.querySelector('#whatsapp-cta').href.split('?')[0];
+      const enquiryUrl=new URL(whatsappLink.href);
+      if(isPhoneLink)enquiryUrl.searchParams.set('text',`Hi, I would like to ask about ${product.title} (${product.code}).`);
       const categoryName=(product.category||'collection').replace(/[-_]/g,' ').replace(/\b\w/g,letter=>letter.toUpperCase());
       const productNotes=(product.description||'A considered find from our current collection.').split(/\s*[·•|]\s*/).filter(Boolean).slice(0,3);
-      const noteCards=productNotes.map((note,index)=>`<article class="detail-note-card"><span>0${index+1}</span><p>${escapeHtml(note)}</p></article>`).join('');
+      const notes=productNotes.map(note=>`<li>${escapeHtml(note)}</li>`).join('');
       detailContent.innerHTML=`
         <div class="detail-intro">
           <div class="detail-visual">
-            <div class="detail-photo"><img id="detail-main-image" src="${assetUrl(product.image)}" alt="${escapeHtml(photoAlt(product.image))}"><span class="detail-image-count"><b id="detail-image-current">01</b> / ${String(gallery.length).padStart(2,'0')}</span></div>
+            <div class="detail-photo"><img id="detail-main-image" src="${assetUrl(product.image)}" alt="${escapeHtml(photoAlt(product.image))}">${gallery.length>1?`<span class="detail-image-count"><b id="detail-image-current">01</b> / ${String(gallery.length).padStart(2,'0')}</span>`:''}</div>
             ${galleryButtons?`<div class="detail-gallery-controls"><button type="button" class="detail-gallery-arrow" data-step="-1" aria-label="Previous product view">←</button>${galleryButtons}<button type="button" class="detail-gallery-arrow" data-step="1" aria-label="Next product view">→</button></div>`:''}
           </div>
           <div class="detail-copy">
             <p class="eyebrow">EVOLVE / ${escapeHtml(categoryName)}</p>
             <h1>${escapeHtml(product.title)}</h1>
             <p class="detail-description">${escapeHtml(product.description||'A considered find from our current collection.')}</p>
-            <div class="detail-meta"><span>PRODUCT REF.</span><b>${escapeHtml(product.code)}</b><i></i><span>${escapeHtml(categoryName)}</span></div>
-            <div class="detail-price-block"><span>PRICE & AVAILABILITY</span><b>Ask us for current details</b></div>
-            <a class="detail-enquire" href="${escapeHtml(chatBase)}?text=${message}" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp <span>↗</span></a>
-            <p class="detail-note">Share <strong>${escapeHtml(product.code)}</strong> and we’ll check this piece for you.</p>
-            <a class="detail-explore" href="#product-details">Explore the details <span>↓</span></a>
+            <div class="detail-meta"><span>Product code</span><strong>${escapeHtml(product.code)}</strong></div>
+            <div class="detail-price-block"><span>PRICE & AVAILABILITY</span><b>${hasWhatsApp?'Ask us for current details':'Availability varies'}</b></div>
+            ${hasWhatsApp?`<a class="detail-enquire" href="${escapeHtml(enquiryUrl.href)}" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp <span>↗</span></a><p class="detail-note">Share <strong>${escapeHtml(product.code)}</strong> and we’ll check this piece for you.</p>`:''}
+            <a class="text-link detail-explore" href="#product-details">Explore the details <span aria-hidden="true">↓</span></a>
           </div>
         </div>
         <section class="detail-story" id="product-details">
-          <div class="detail-story-heading"><p class="eyebrow">01 / THE PIECE</p><h2>A closer look.</h2><p>${escapeHtml(product.alt||product.title)}.</p></div>
-          <div class="detail-note-cards">${noteCards||`<article class="detail-note-card"><span>01</span><p>${escapeHtml(categoryName)} collection</p></article>`}</div>
+          <div class="detail-story-heading"><h2>A closer look.</h2><p>${escapeHtml(product.alt||product.title)}.</p></div>
+          <ul class="detail-notes">${notes}</ul>
         </section>
         <section class="detail-information">
-          <div><p class="eyebrow">02 / BEFORE YOU ENQUIRE</p><h2>Know the piece.</h2></div>
+          <h2>Before you enquire.</h2>
           <div class="detail-accordions">
             <details class="detail-accordion" open><summary>Product overview</summary><p>${escapeHtml(product.alt||product.title)}. ${escapeHtml(product.description||'A considered find from our current collection.')}</p></details>
-            <details class="detail-accordion"><summary>Availability & ordering</summary><p>Stock and pricing can change as the collection updates. Message us with product code ${escapeHtml(product.code)} and we’ll confirm the latest details.</p></details>
-            <details class="detail-accordion"><summary>Delivery & returns</summary><p>Delivery timing and return details are confirmed when you enquire, so we can share the latest information for this item.</p></details>
+            ${hasWhatsApp?`<details class="detail-accordion"><summary>Availability & ordering</summary><p>Stock and pricing can change as the collection updates. Message us with product code ${escapeHtml(product.code)} and we’ll confirm the latest details.</p></details>`:''}
           </div>
         </section>
-        ${related.length?`<section class="detail-related"><p class="eyebrow">03 / CONTINUE THE EDIT</p><h2>You may also like</h2><div class="products">${related.map(item=>productMarkup(item).outerHTML).join('')}</div></section>`:''}`;
+        ${related.length?`<section class="detail-related"><h2>You may also like</h2><div class="products">${related.map(item=>productMarkup(item).outerHTML).join('')}</div></section>`:''}`;
       let selectedPhoto=0;
       function setPhoto(index){
         selectedPhoto=(index+gallery.length)%gallery.length;
@@ -299,18 +283,34 @@
       }
       detailContent.querySelectorAll('.detail-thumb').forEach(button=>button.addEventListener('click',()=>setPhoto(Number(button.dataset.index))));
       detailContent.querySelectorAll('.detail-gallery-arrow').forEach(button=>button.addEventListener('click',()=>setPhoto(selectedPhoto+Number(button.dataset.step))));
-      detailContent.querySelector('.detail-explore').addEventListener('click',event=>{event.preventDefault();detailContent.querySelector('#product-details').scrollIntoView({behavior:'smooth',block:'start'})});
-      watchReveals(detailContent.querySelectorAll('.detail-visual,.detail-copy,.detail-story-heading,.detail-note-card,.detail-information,.detail-related'));
-      watchReveals(detailContent.querySelectorAll('.detail-related .product'));
+      detailContent.querySelector('.detail-explore').addEventListener('click',event=>{
+        event.preventDefault();
+        detailContent.querySelector('#product-details').scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth'});
+      });
+      watchReveals(detailContent.querySelectorAll('.detail-story,.detail-information,.detail-related'));
     }
-    function enterPage(page){page.hidden=false;page.classList.remove('page-enter');void page.offsetWidth;page.classList.add('page-enter');window.scrollTo({top:0,behavior:'smooth'})}
-    function updateRoute(){const hash=location.hash;const isAll=hash==='#all-products';const isDetail=hash.startsWith('#product/');homePage.hidden=isAll||isDetail;allProductsPage.hidden=!isAll;productDetailPage.hidden=!isDetail;if(isDetail){renderProductDetail(decodeURIComponent(hash.slice('#product/'.length)));enterPage(productDetailPage)}else if(isAll){enterPage(allProductsPage)}else{enterPage(homePage)}}
+    let currentPage=null;
+    function enterPage(page,target){
+      page.classList.remove('page-enter');
+      void page.offsetWidth;
+      page.classList.add('page-enter');
+      requestAnimationFrame(()=>{
+        if(page.hidden)return;
+        if(page===homePage)refreshGallery();
+        if(target)target.scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth'});
+        else window.scrollTo({top:0,behavior:'instant'});
+      });
+    }
+    function updateRoute(){const hash=location.hash;const isAll=hash==='#all-products';const isDetail=hash.startsWith('#product/');const page=isDetail?productDetailPage:isAll?allProductsPage:homePage;homePage.hidden=page!==homePage;allProductsPage.hidden=page!==allProductsPage;productDetailPage.hidden=page!==productDetailPage;if(isDetail){let code;try{code=decodeURIComponent(hash.slice('#product/'.length))}catch{code=''}renderProductDetail(code);enterPage(page)}else if(page!==currentPage){const target=page===homePage&&hash?document.getElementById(hash.slice(1)):null;enterPage(page,target)}currentPage=page}
     window.addEventListener('hashchange',updateRoute);updateRoute();
     const listingProducts=[...allProductsGrid.querySelectorAll('.product')];
     document.querySelectorAll('#all-products-page .filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('#all-products-page .filter').forEach(item=>item.classList.remove('active'));button.classList.add('active');const category=button.dataset.filter;let visible=0;listingProducts.forEach(product=>{const show=category==='all'||product.dataset.category===category;product.hidden=!show;if(show)visible++});document.querySelector('#all-products-page .empty-state').hidden=visible>0}));
-    document.querySelector('.menu-toggle').addEventListener('click',()=>document.querySelector('.nav').classList.toggle('open'));
-    document.querySelectorAll('.nav a').forEach(link=>link.addEventListener('click',()=>document.querySelector('.nav').classList.remove('open')));
-    document.querySelector('.signup').addEventListener('submit',event=>{event.preventDefault();showToast('You’re on the list. See you in your inbox!');event.target.reset()});
+    const menuToggle=document.querySelector('.menu-toggle');
+    const navigation=document.querySelector('.nav');
+    menuToggle.setAttribute('aria-expanded','false');
+    menuToggle.setAttribute('aria-controls','nav');
+    menuToggle.addEventListener('click',()=>menuToggle.setAttribute('aria-expanded',String(navigation.classList.toggle('open'))));
+    navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navigation.classList.remove('open');menuToggle.setAttribute('aria-expanded','false')}));
   </script>
 </body>
 </html>
